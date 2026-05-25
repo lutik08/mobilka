@@ -1,0 +1,52 @@
+.container {
+    width: 414px;
+    height: 896px;
+    background-color: #ff4b3a;
+    overflow: hidden;
+    position: relative;
+    border-radius: 30px;
+}
+.body{
+    margin: 0;
+    padding: 0;
+}
+.logo {
+    margin-top: 40px;
+    margin-left: 30px;
+    width: 73px;
+    height: 73px;
+}
+.title{
+    margin-top: 20px;
+    margin-left: 30px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #fff;
+    font-size: 50px;
+    font-weight: 1000;
+}
+.btn{
+    display: block;
+    background: #fff;
+    color: #FA4A0C;
+    border-radius: 30px;
+    border: 0;
+    font-size: 14px;
+    font-weight: bold;
+    margin: -90px 0 50px 50px;  
+    text-align: center;
+    width: fit-content; 
+    padding: 20px 110px;
+    position: relative;
+    z-index: 1;
+}
+.link{
+    text-decoration: none;
+    
+}
+.footer{
+    margin-top: 40px;
+}
+.image-box{
+    margin-top: 35px;
+
+}

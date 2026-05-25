@@ -1,0 +1,166 @@
+• { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+}
+body {
+    background-color: #F5F5F8;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.app-screen {
+    width: 414px;
+    height: 896px;
+    background-color: #F5F5F8;
+    border-radius: 35px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    padding: 0 40px;
+}
+.page-header {
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    margin-top: 20px;
+}
+.back-btn {
+     position: absolute; 
+     left: 0; 
+     margin-top: 10px;
+}
+
+.back-btn img { 
+    width: 20px; 
+    height: 20px; 
+    object-fit: contain; 
+}
+
+.page-title { 
+    font-size: 18px; 
+    font-weight: 600; 
+}
+
+.container { 
+    flex-grow: 1; 
+    overflow-y: auto;
+}
+
+.container::-webkit-scrollbar {
+    display: none;
+}
+
+.main-title {
+    font-size: 34px;
+    font-weight: 700;
+    margin: 10px 0 30px;
+}
+
+.section-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.section-label {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.block-label {
+    display: block;
+    margin: 30px 0 12px;
+}
+
+.orange-link {
+    color: #FA4A0C;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.card {
+    background: #FFFFFF;
+    border-radius: 20px;
+    padding: 25px 30px;
+}
+
+.address-card h4 {
+    font-size: 17px;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.address-text {
+    font-size: 15px;
+    line-height: 1.4;
+    padding-bottom: 12px;
+    margin-bottom: 12px;
+}
+
+.phone-text {
+    font-size: 15px;
+}
+
+.radio-row {
+    display: flex;
+    align-items: center;
+    padding: 15px 0;
+}
+
+.custom-radio {
+    width: 16px;
+    height: 16px;
+    border: 1.5px solid #9A9A9D;
+    border-radius: 50%;
+    margin-right: 15px;
+    position: relative;
+}
+.custom-radio.checked { border-color: #FA4A0C; }
+.custom-radio.checked::after {
+    content: '';
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    background-color: #FA4A0C;
+    border-radius: 50%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.radio-name { 
+    font-size: 17px; 
+    font-weight: 400;
+}
+
+.total-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 40px;
+}
+.total-label { font-size: 17px; }
+.total-price { 
+    font-size: 22px; 
+    font-weight: 700; 
+}
+
+.footer-area { padding: 20px 0 40px; }
+.orange-button {
+    background-color: #FA4A0C;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 30px;
+    width: 100%;
+    height: 60px;
+    font-size: 17px;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: inherit;
+}

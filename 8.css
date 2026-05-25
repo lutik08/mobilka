@@ -1,0 +1,113 @@
+• { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+    background-color: #F6F6F9;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.app-screen {
+    width: 414px;
+    height: 896px;
+    background-color: #F6F6F9;
+    border-radius: 35px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    padding: 0 40px;
+}
+.page-header {
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.favorite-btn img {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
+
+.back-btn img{
+    width: 20px;
+    height: 20px;
+    margin-top: 8px;
+}
+.scroll-container {
+    flex-grow: 1;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.scroll-container::-webkit-scrollbar { display: none; }
+
+.plate-wrapper img{
+    width: 340px;
+    height: 340px;
+    margin-top: 5px;
+}
+
+.slider-dots {
+    display: flex;
+    gap: 8px;
+    margin-top: 0px;
+}
+.dot {
+    width: 8px;
+    height: 8px;
+    background-color: #C4C4C4;
+    border-radius: 50%;
+}
+.dot.active {
+    background-color: #FA4A0C;
+}
+.product-title {
+    font-size: 28px;
+    font-weight: 600;
+    color: #000;
+    text-align: center;
+    margin-bottom: 8px;
+}
+.product-price {
+    font-size: 22px;
+    font-weight: 700;
+    color: #FA4A0C;
+    margin-bottom: 5px;
+    margin-top: 5px;
+}
+.info-block {
+    width: 100%;
+    margin-bottom: 5px;
+    line-height: 1;
+}
+.info-block h3 {
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 1px;
+}
+.info-block p {
+    font-size: 15px;
+    color: #000;
+    opacity: 0.5;
+    line-height: 1.4;
+}
+.footer-area {
+    padding: 20px 0 40px;
+}
+.orange-button {
+    background-color: #FA4A0C;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 30px;
+    width: 100%;
+    height: 60px;
+    font-size: 17px;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+

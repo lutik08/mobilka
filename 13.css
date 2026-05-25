@@ -1,0 +1,146 @@
+• { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+}
+body {
+    background-color: #F5F5F8;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.app-screen {
+    width: 414px;
+    height: 896px;
+    background-color: #F5F5F8;
+    border-radius: 35px;
+    display: flex;
+    flex-direction: column;
+    padding: 0 40px;
+    position: relative;
+}
+.page-header {
+    height: 100px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    margin-top: 20px;
+}
+.back-btn { 
+    position: absolute; 
+    left: 0; 
+}
+.back-btn img { 
+    width: 20px; 
+    height: 20px; 
+    object-fit: contain; 
+}
+
+.scroll-container { 
+    flex-grow: 1; 
+    overflow-y: auto; 
+}
+.scroll-container::-webkit-scrollbar { display: none; }
+
+.main-title {
+    font-size: 34px;
+    font-weight: 700;
+    margin: 10px 0 35px;
+}
+.section-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+.section-label {
+    font-size: 18px;
+    font-weight: 600;
+}
+.orange-link {
+    color: #FA4A0C;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+}
+.card {
+    background: #FFFFFF;
+    border-radius: 20px;
+    padding: 10px;
+}
+.info-card {
+    display: flex;
+    gap: 15px;
+}
+.avatar-pink {
+    width: 100px;
+    height: 80px;
+    background-color: #F8D1D1;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.avatar-pink img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.info-text h4 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+.info-text .email, .info-text .phone {
+    font-size: 13px;
+    opacity: 0.5;
+    margin-bottom: 5px;
+}
+.info-text .address {
+    font-size: 13px;
+    opacity: 0.5;
+    line-height: 1.4;
+    border-top: 1px solid #F2F2F2;
+    padding-top: 10px;
+    margin-top: 10px;
+}
+.profile-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 25px;
+}
+.menu-item {
+    background: #FFFFFF;
+    border-radius: 20px;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-decoration: none;
+    color: #000000;
+}
+.menu-item span {
+    font-size: 18px;
+    font-weight: 600;
+}
+.menu-item img {
+    width: 14px;
+    height: 14px;
+    object-fit: contain;
+}
+
+.footer-area { padding: 20px 0 40px; }
+.orange-button {
+    background-color: #FA4A0C;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 30px;
+    width: 100%;
+    height: 60px;
+    font-size: 17px;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: inherit;
+    margin-bottom: 5px;
+}
